@@ -1,0 +1,12 @@
+{
+  "name": "calculatorlib",
+  "version": "1.0.0",
+  "description": "Exact calculators for Gemini CLI: search about 8,000 calculators (finance, tax, payroll, health, math, dates), run them with exact inputs, convert units, read exchange rates and local time. Every number comes from the CalculatorLib engine, with sources and a link to the filled-in page.",
+  "mcpServers": {
+    "calculatorlib": {
+      "httpUrl": "https://calculatorlib.com/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
